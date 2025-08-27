@@ -1,0 +1,18 @@
+<head th:fragment="head">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${pageTitle} ?: 'TruFit Ecommerce'">TruFit Ecommerce</title>
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" th:href="@{/frontend/css/stylesheet.css}">
+    <link rel="stylesheet" th:href="@{/frontend/css/reponsive.css}">
+    <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+
+    <!-- Page Specific CSS -->
+    <link rel="stylesheet"
+          th:if="${pageCss != null}"
+          th:href="@{'/frontend/css/' + ${pageCss} + '.css'}">
+
+    <!-- Extra Page Specific Styles -->
+    <div th:insert="~{::extra-styles}"></div>
+</head>

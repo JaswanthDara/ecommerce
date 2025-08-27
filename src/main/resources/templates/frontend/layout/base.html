@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:fragment="base(content, pageTitle)">
+<head th:replace="frontend/fragments/head :: head(pageTitle=${pageTitle})"></head>
+<body>
+
+    <!-- Header Fragment -->
+    <div th:replace="frontend/fragments/header :: header"></div>
+
+    <!-- Main Content -->
+    <main>
+        <div th:insert="${content}"></div>
+    </main>
+
+    <!-- Footer Fragment -->
+    <div th:replace="frontend/fragments/footer :: footer"></div>
+
+    <!-- Scripts -->
+    <div th:replace="frontend/fragments/scripts :: scripts"></div>
+
+    <!-- Extra styles/scripts -->
+    <div th:fragment="extra-styles"></div>
+    <div th:fragment="extra-scripts"></div>
+
+</body>
+</html>

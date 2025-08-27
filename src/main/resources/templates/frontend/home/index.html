@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{frontend/layout/base :: base(~{::body}, 'Home')}">
+
+<body>
+	<section class="home-banner">
+	      <div class="container">
+	         <div class="content">
+	         <div class="row">
+	            <div class="col-6">
+	               <div class="colleft">
+	                  <h3>Stay warm in style with</h3>
+	               </div>
+	            </div>
+	            <div class="col-6">
+	               <div class="colright">
+	                  <h1><strong>Our</strong> <span>Luxurious</span></h1>
+	               </div>
+	            </div>
+	         </div>
+	         </div>
+	      </div>
+	      <style>
+	.marquee {
+	  width: 100%;
+	  height: 500px;
+	  margin: 0 auto;
+	  overflow: hidden;
+	  white-space: nowrap;
+	}
+	.marquee-content {
+	  display: inline-block;
+	  margin-top: 5px;
+	  animation: marquee 15s linear infinite;
+	}
+	.item-collection-1 {
+	  position: relative;
+	  left: 0%;
+	  animation: swap 15s linear infinite;
+	}
+	@keyframes swap {
+	  0%, 100% {
+	    left: 0%;
+	  }
+	  100.01%,
+	  100% {
+	    left: 100%;
+	  }
+	}
+	@keyframes marquee {
+	  0% {
+	    transform: translateX(0)
+	  }
+	  100% {
+	    transform: translateX(-100%)
+	  }
+	}
+	      </style>
+	     <div class="marquee">
+	      <div class="marquee-content">
+	          <span class="item-collection-1">
+	              <span><img th:src="@{frontend/images/1.png}" alt="image1" title="image1" width="auto" height="500"></span>
+	              <span><img th:src="@{frontend/images/2.png}" alt="image2" title="image2" width="auto" height="500"></span>
+	              <span><img th:src="@{frontend/images/4.png}" alt="image4" title="image4" width="auto" height="500"></span>
+	              <span><img th:src="@{frontend/images/5.png}" alt="image5" title="image5" width="auto" height="500"></span>
+	              <span><img th:src="@{frontend/images/3.png}" alt="image3" title="image3" width="auto" height="500"></span>
+	          </span>
+	          <span class="item-collection-2">
+	            <span><img th:src="@{frontend/images/1.png}" alt="image1" title="image1" width="auto" height="500"></span>
+	            <span><img th:src="@{frontend/images/2.png}" alt="image2" title="image2" width="auto" height="500"></span>
+	            <span><img th:src="@{frontend/images/4.png}" alt="image4" title="image4" width="auto" height="500"></span>
+	            <span><img th:src="@{frontend/images/5.png}" alt="image5" title="image5" width="auto" height="500"></span>
+	            <span><img th:src="@{frontend/images/3.png}" alt="image3" title="image3" width="auto" height="500"></span>
+	      </div>
+	      </div>
+				 <!-- <marquee>
+					<img th:src="@{frontend/images/1.png}" alt="">
+				   <img th:src="@{frontend/images/2.png}" alt="">
+				   <img th:src="@{frontend/images/4.png}" alt="">
+				   <img th:src="@{frontend/images/5.png}" alt="">
+				   <img th:src="@{frontend/images/3.png}" alt="">
+				 </marquee> -->
+	          </section>
+	        <canvas style="display: block; width: 1632px; height: 345px; z-index: 8388635; position: absolute; pointer-events: none;" data-engine="three.js r158" width="1632" height="345"></canvas>
+	 
+	     
+
+	      <section class="home2">
+	         <div class="container">
+	            <div class="home-wrap1">
+	               <div class="row">
+	                  <div class="col-md-7">
+	                     <div class="colleft">
+	                        <img th:src="@{frontend/images/img1.jpg}" alt="image" title="image" width="787px" height="471px">
+	                     </div>
+	                  </div>
+	                  <div class="col-md-5">
+	                     <div class="colright">
+	                        <h2>BLACK JACKET Y-8</h2>
+	                        <p>A fashion-forward garment that effortlessly combines contemporary design with timeless elegance.</p>
+	                        <a href="product.html">Shop Now <span>	&rarr;</span></a>
+	                     </div>
+	                  </div>
+	               </div>
+	            </div>
+	            <div class="home-wrap2">
+	               <div class="row">
+	                  <div class="col-md-7">
+	                     <div class="content">
+	                        <h2>NEW FASHION</h2>
+	                        <p>Step up your style game with our brand new fashion jacket designed exclusively for women.</p>
+	                       <div class="shop-btn">
+	                        <a href="product.html">Shop Now <span>	&rarr;</span></a>
+	                       </div>
+	                     </div>
+	                  </div>
+	                  <div class="col-md-5">
+	                     <div class="image">
+	                        <img th:src="@{frontend/images/img2.jpg}" alt="image" title="image" width="554px" height="477px">
+	                     </div>
+	                  </div>
+	               </div>
+	            </div>
+	         </div>
+	      </section>
+	     
+	      <section class="shop-banner">
+	     
+	          <div class="row">
+
+	            <div class="col-md-6">
+	                <div class="banner-image1">
+	                    <img th:src="@{frontend/images/banner-left.png}" alt="banner" title="banner" width="245px" height="502px">
+	                </div>
+	                <div class="banner-left">
+	                    <div class="banner-content">
+	    
+	                     <div class="title">   <h2><span class="color1">NEW</span> <span class="color2">LOOK</span> <span class="color3">BOOK</span></h2></div>
+	                        <a href="product.html">Shop Now <span>	&rarr;</span></a>
+	                    </div>
+	                     </div>
+	            </div>
+	            <div class="col-md-6">
+	                <div class="banner-image2">
+	                    <img th:src="@{frontend/images/banner-right.png}" alt="banner" title="banner" width="245px" height="502px">
+	                </div>
+	                <div class="banner-right">
+	                  <h2>NEW LOOK</h2>
+	                  <p>21 PIECE LIMITED EDITION // <span> BY ALEX WANG</span></p>
+	                  <a href="product.html">Shop Now <span>	&rarr;</span></a>
+	                </div>
+	            </div>
+	          </div>
+	        
+	      </section>
+		   <section class="men">
+	         <div class="container">
+	            <div class="heading">
+	               <h2>Discover Stylish Men's Jackets for Every Occasion</h2>
+	            </div>
+	            <div class="men-slider row">
+	               <div class="col-md-3">
+	                  <div class="men-box">
+	                     <div class="men-image">
+	                        <img th:src="@{frontend/images/men1.jpg}" alt="men" title="men" width="320px" height="440px">
+	                     </div>
+	                
+	                  <div class="men-info">
+	                     <h3>Classic Elegance JACKET</h3>
+	                     <span>$200</span>
+	                  </div>
+	               </div>
+	               </div>
+	               <div class="col-md-3">
+	                  <div class="men-box">
+	                     <div class="men-image">
+	                        <img th:src="@{frontend/images/men3.jpg}" alt="men" title="men" width="320px" height="440px">
+	                     </div>
+	                     <div class="men-info">
+	                        <h3>Lightweight Linen Jacket</h3>
+	                        <span>$199</span>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="col-md-3">
+	                  <div class="men-box">
+	                     <div class="men-image">
+	                        <img th:src="@{frontend/images/il_794xN.4155397384_7ews.webp}" alt="men" title="men" width="320px" height="440px"> 
+	                     </div>
+	                     <div class="men-info">
+	                        <h3>The Leather Biker Jacket</h3>
+	                        <span>$149</span>
+	                     </div>
+	                  </div>
+	               </div>
+				   
+	               <div class="col-md-3">
+	                  <div class="men-box">
+	                     <div class="men-image">
+	                        <img th:src="@{frontend/images/noah-black-Hng0RpHDgHI-unsplash.jpg}" alt="men" title="men" width="320px" height="440px"> 
+	                     </div>
+	                     <div class="men-info">
+	                        <h3>All-Weather Utility Jacket</h3>
+	                        <span>$179</span>
+	                     </div>
+	                  </div>
+	               </div>
+	            </div>
+	            <div class="shop-btn">
+	                <a class="btn" href="product.html">SHOP MORE</a>
+	            </div>
+	         </div>
+	      </section>
+	      <section class="women">
+	        <div class="container">
+	            <div class="row women-wrap">
+	                <div class="col-md-4">
+	                    <div class="women-left">
+	                        <img th:src="@{frontend/images/women1.png}" alt="image" title="image" width="371px" height="661px">
+	                    </div>
+	                </div>
+	                <div class="col-md-8">
+	                    <div class="women-right">
+	                        <div class="women-title">
+	                            <span>Look stylish with our</span>
+	                            <h2>Women's Collection</h2>
+	                        </div>
+	                        <div class="women-slider row">
+	                            <div class="col-md-4">
+	                                <div class="women-box">
+	                                 <div class="women-image">
+	                                    <img th:src="@{frontend/images/women2.png}" alt="women" width="264px" height="345px">
+	                                 </div>
+	                                 <div class="women-info">
+	                                    <h3>Utility Cargo Jacket</h3>
+	                                    <span>$109</span>
+	                                 </div>
+	                                </div>
+	                            </div>
+	                            <div class="col-md-4">
+	                              <div class="women-box">
+	                               <div class="women-image">
+	                                  <img th:src="@{frontend/images/women3.png}" alt="women" width="264px" height="345px">
+	                               </div>
+	                               <div class="women-info">
+	                                  <h3>The Classic Trench Coat</h3>
+	                                  <span>$199</span>
+	                               </div>
+	                              </div>
+	                          </div>
+	                          <div class="col-md-4">
+	                           <div class="women-box">
+	                            <div class="women-image">
+	                               <img th:src="@{frontend/images/women4.png}" alt="women" width="264px" height="345px">
+	                            </div>
+	                            <div class="women-info">
+	                               <h3>Quilted Puffer Jacket</h3>
+	                               <span>$159</span>
+	                            </div>
+	                           </div>
+	                       </div>
+	                        </div>
+	                        <div class="women-content"> 
+	                           <h3>Elevate Your Winter Style with Luxurious Wool Mufflers</h3>
+	                           <p>Embrace the chilly weather in style with our collection of luxurious wool mufflers. Crafted with the finest quality wool, these mufflers are designed to keep you warm while adding a touch of elegance to your outfits. The natural warmth and insulation properties of wool make them perfect for battling the cold temperatures, ensuring you stay cozy and snug throughout the day.</p>
+	                           <span>$199</span>
+	                         <div class="shop-btn">
+	                           <a href="product.html" class="btn">Shop More</a>
+	                         </div>
+	                        </div>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+	      </section>
+	      <section class="new-arrival">
+	         <div class="arrival-image">
+	            <img th:src="@{frontend/images/new-arrival.png}" alt="arrival" title="arrival" width="254px" height="267px">
+	         </div>
+	           <div class="arrival-wrap"> 
+	                      
+	              <div class="col50">
+	                     <div class="arrival">
+	                        <h2>Unleash Your Style!</h2>
+	                         <p>Get ready to revamp your wardrobe with our latest arrivals! We've curated a stunning collection of fashion-forward pieces that are guaranteed to turn heads. From trendy tops to chic dresses, our new arrivals showcase the latest styles and designs.</p>
+	                         <a href="product.html" class="btn">Shop Now</a>   
+	                        
+	                     </div>
+	                   
+	                  </div>
+	                  <div class="col50">
+	                     <div class="newsletter row">
+	                        <div class="col-md-6">
+	                       <div class="newsletter-info">
+	                       <h2>Shop the Latest Trends!</h2>
+	                       <p>Stay ahead of the fashion curve with our newest arrivals. We've scoured the fashion world to bring you the hottest trends of the season. From statement accessories to must-have outerwear, our latest collection offers a wide range of stylish options to suit every taste.  </p>
+	                   
+	                     </div>
+	                        </div>
+	                        <div class="col-md-6">
+	                           <div class="input-box">
+	                              <input type="text" placeholder="lorem...">
+	                              <span>&rarr;</span>
+	                           </div>
+	                        </div>
+	                     </div>
+	                  </div>
+	               </div>
+	            </div>
+
+	      </section>
+</body>
+</html>

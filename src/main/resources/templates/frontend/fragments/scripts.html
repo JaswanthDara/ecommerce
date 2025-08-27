@@ -1,0 +1,11 @@
+<!-- templates/fragments/scripts.html -->
+<th:block th:fragment="scripts">
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Custom JS -->
+    <script th:src="@{/frontend/js/custom.js}"></script>
+
+    <!-- Extra Page Specific Scripts (only if defined) -->
+    <!--<th:block th:if="${pageScripts != null}" th:replace="${pageScripts}"></th:block>-->
+</th:block>

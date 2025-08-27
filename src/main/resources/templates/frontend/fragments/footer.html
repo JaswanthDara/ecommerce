@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<footer th:fragment="footer">
+   <div class="container">
+      <div class="row">
+
+         <!-- Newsletter -->
+         <div class="col-md-4">
+            <div class="footer-info">
+               <h3>EMAIL SIGN-UP</h3>
+               <p>Sign up for email updates on the latest collection, campaigns and videos</p>
+               <form th:action="@{/subscribe}" method="post">
+                  <input type="email" name="email" placeholder="Email" required>
+                  <button type="submit">Subscribe</button>
+               </form>
+            </div>
+         </div>
+
+         <!-- RUDSAK -->
+         <div class="col-md-2">
+            <div class="footer-links">
+               <h3>RUDSAK</h3>
+               <ul class="links">
+                  <li><a th:href="@{/our-story}">Our Story</a></li>
+                  <li><a th:href="@{/gift-cards}">Gift Cards</a></li>
+                  <li><a th:href="@{/careers}">Careers</a></li>
+                  <li><a th:href="@{/sustainability}">Sustainability</a></li>
+               </ul>
+            </div>
+         </div>
+
+         <!-- Reach Us -->
+         <div class="col-md-2">
+            <div class="footer-links">
+               <h3>REACH US</h3>
+               <ul class="links">
+                  <li><a th:href="@{/stores}"><img th:src="@{/frontend/images/placeholder.png}" alt=""> Store Locator</a></li>
+                  <li><a th:href="@{/chat}"><img th:src="@{/frontend/images/messenger.png}" alt=""> Live Chat</a></li>
+                  <li><a th:href="@{/contact}"><img th:src="@{/frontend/images/telephone.png}" alt=""> Contact</a></li>
+               </ul>
+            </div>
+         </div>
+
+         <!-- Social Links -->
+         <div class="col-md-2">
+            <div class="footer-links">
+               <h3>FIND US ON</h3>
+               <ul class="links">
+                  <li><a href="#"><img th:src="@{/frontend/images/facebook.png}" alt=""> Facebook</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/instagram.png}" alt=""> Instagram</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/youtube.png}" alt=""> YouTube</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/pinterest.png}" alt=""> Pinterest</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/video.png}" alt=""> TikTok</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/linkedin.png}" alt=""> LinkedIn</a></li>
+                  <li><a href="#"><img th:src="@{/frontend/images/shopify.png}" alt=""> Spotify</a></li>
+               </ul>
+            </div>
+         </div>
+
+         <!-- Support -->
+         <div class="col-md-2">
+            <div class="footer-links">
+               <h3>SUPPORT</h3>
+               <ul class="links">
+                  <li><a th:href="@{/klarna}">KLARNA</a></li>
+                  <li><a th:href="@{/orders}">Order & Shipping</a></li>
+                  <li><a th:href="@{/repairs}">Repairs & Warranty</a></li>
+                  <li><a th:href="@{/returns}">Return & Exchange</a></li>
+                  <li><a th:href="@{/faq}">FAQ</a></li>
+                  <li><a th:href="@{/privacy}">Privacy Policy</a></li>
+               </ul>
+            </div>
+         </div>
+
+      </div>
+   </div>
+</footer>
+</html>

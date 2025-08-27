@@ -1,0 +1,103 @@
+<header th:fragment="header">
+    <div class="head-container">
+        <div class="head-left">
+            <div class="logo">
+                <a th:href="@{/}">
+                    <img th:src="@{/frontend/images/logo.png}" alt="True Fit" width="150px">
+                </a>
+            </div>
+        </div>
+        <div class="head-right">
+            <div class="head-links">
+                <ul class="links">
+                    <li><a th:href="@{/}">Home</a></li>
+                    <li><a th:href="@{/product}">Product</a></li>
+                    <li><a th:href="@{/about}">About</a></li>
+                    <li><a th:href="@{/blog}">Blog</a></li>
+                    <li><a th:href="@{/contact}">Contact</a></li>
+                    
+                    <!-- Search Button -->
+                    <li>
+                        <button class="openBtn" onclick="openSearch()">
+                            <img th:src="@{/frontend/images/search.png}" alt="search" width="24px" height="24px">
+                        </button>
+                    </li>
+                    
+                    <!-- Search Overlay -->
+                    <div id="myOverlay" class="overlay">
+                        <span class="closebtn" onclick="closeSearch()" title="Close Overlay">×</span>
+                        <div class="overlay-content">
+                            <form th:action="@{/search}" method="get">
+                                <input type="text" placeholder="Search.." name="search">
+                                <button type="submit">
+                                    <img th:src="@{/frontend/images/search.png}" alt="search" width="24px" height="24px">
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Button -->
+                    <li>
+                        <button class="cart" onclick="show('popup')">
+                            <img th:src="@{/frontend/images/shopping-cart.png}" alt="cart" title="cart" width="24px" height="24px">
+                        </button>
+                    </li>
+                    
+                    <!-- Cart Popup -->
+                    <div class="popup" id="popup">
+                        <h2>Your Cart</h2>
+                        <ul class="cart-popup">
+                            <li>
+                                <div class="cart-img">
+                                    <img th:src="@{/frontend/images/product1.png}" alt="product" title="product">
+                                </div>
+                                <div class="cart-info">
+                                    <div class="cart-name">
+                                        <h3>Circle Neck Cami for Women</h3>
+                                        <h4>$12.99</h4>
+                                    </div>
+                                    <div class="cart-del">
+                                        <img th:src="@{/frontend/images/trash.png}" alt="delete" title="delete" width="32px" height="32px">
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="cart-img">
+                                    <img th:src="@{/frontend/images/product2.png}" alt="product" title="product">
+                                </div>
+                                <div class="cart-info">
+                                    <div class="cart-name">
+                                        <h3>Pure Woolen Coat for Men</h3>
+                                        <h4>$15.99</h4>
+                                    </div>
+                                    <div class="cart-del">
+                                        <img th:src="@{/frontend/images/trash.png}" alt="delete" title="delete" width="32px" height="32px">
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="cart-img">
+                                    <img th:src="@{/frontend/images/product3.png}" alt="product" title="product">
+                                </div>
+                                <div class="cart-info">
+                                    <div class="cart-name">
+                                        <h3>V-shape Woolen Coat for Men</h3>
+                                        <h4>$12.99</h4>
+                                    </div>
+                                    <div class="cart-del">
+                                        <img th:src="@{/frontend/images/trash.png}" alt="delete" title="delete" width="32px" height="32px">
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="total">
+                                <h4>Sub Total</h4>
+                                <h5>$41.97</h5>
+                            </li>
+                        </ul>
+                        <a href="#" class="checkout btn" onclick="hide('popup')">Checkout</a>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
